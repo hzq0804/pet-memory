@@ -15,35 +15,29 @@
 
 ## 安装
 
-### 方式一：dsh 命令行
+### 方式一：在 dsh 插件页填仓库地址（推荐）
 
-```bash
-dsh plugin add pet-memory
-```
-
-或指定 profile：
-
-```bash
-dsh --profile web plugin add pet-memory
-```
-
-### 方式二：从 GitHub 直接装
-
-在 dsh 的「设置 → 插件 → 添加插件」里填：
+打开 dsh → 设置 → 插件 → 添加插件，输入：
 
 ```
 hzq0804/pet-memory
 ```
 
-### 方式三：手动
+### 方式二：手动复制目录
 
-把本仓库的 `package.json`、`cordis.patch.yml`、`lib/` 复制到 profile 的
-`node_modules/pet-memory/` 下，再在 `cordis.patch.yml` 里加：
+把本仓库的 `package.json`、`cordis.patch.yml`、`lib/` 复制到 profile 的 `node_modules/pet-memory/` 下，
+再在 profile 的 `cordis.patch.yml` 里加：
 
 ```yaml
 - insert:
     - id: pet-memory
       name: pet-memory
+```
+
+### 方式三：命令行
+
+```bash
+dsh plugin add https://github.com/hzq0804/pet-memory
 ```
 
 装完把 dsh 重启一次。
