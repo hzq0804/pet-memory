@@ -1,6 +1,6 @@
 {
   "name": "pet-memory",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "鱼鱼桌宠长期记忆 dsh 插件：本地人可读 JSON 存储，三档寿命、懒衰减、检索续命、归档捞回与首轮注入。",
   "keywords": ["dsh", "plugin", "memory", "pet-float"],
   "license": "MIT",
