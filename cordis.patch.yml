@@ -1,0 +1,11 @@
+# pet-memory bundle 自带 patch（dsh.bundle.patch 指向本文件）
+# 条目 id 固定为 pet-memory；name 用裸包名，包位于 profile 的 node_modules 下时由宿主解析。
+# config 缺省字段走插件 schema 默认值：injectLimit=8, injectChars=1200, injectEnabled=true, decayEnabled=true。
+- insert:
+    - id: pet-memory
+      name: pet-memory
+      config:
+        injectLimit: 8
+        injectChars: 1200
+        injectEnabled: true
+        decayEnabled: true
